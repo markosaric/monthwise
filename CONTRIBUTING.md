@@ -58,6 +58,8 @@ approved **before** the plan.
   - **Branch:** `feat/<short-name>`
   - **Changes:** FR-7, A4 (the requirements this appendix replaces or extends)
 
+  **Why:** <the reason for the change, e.g. a user request or a review finding>
+
   <the new or changed requirements, written the same way as the original ones>
   ```
 
